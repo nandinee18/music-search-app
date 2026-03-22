@@ -1,0 +1,52 @@
+body{
+    background:#121212;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+input{
+    padding:10px;
+    width:200px;
+    margin:10px;
+}
+
+button{
+    padding:10px;
+    background:#1DB954;
+    color:white;
+    border:none;
+}
+
+#results{
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+#results div{
+    background:#181818;
+    padding:15px;
+    border-radius:10px;
+}
+
+img{
+    width:140px;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+audio{
+    width: 100%;
+    margin-top:10px;
+}
+
+h3{
+    font-size:16px;
+}
+
+p{
+    font-size:14px;
+    color:#aaa;
+}
